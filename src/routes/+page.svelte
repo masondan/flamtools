@@ -72,7 +72,7 @@
 						<h3 class="category-title">{category.name}</h3>
 						<div class="tools-grid">
 							{#each category.tools as tool}
-								<a href={tool.url} class="btn-toolkit" rel="noreferrer" target="_blank">
+								<a href={tool.url} class="btn-toolkit" rel="noopener" target="_blank">
 									{tool.name}
 								</a>
 							{/each}
